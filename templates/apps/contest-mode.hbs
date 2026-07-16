@@ -1,0 +1,21 @@
+<div class="contest-mode" style="padding: 20px;">
+    <!-- Stars Section -->
+    <div style="text-align: center; margin-bottom: 2rem; padding: 1rem; border-radius: 12px; background: rgba(0,0,0,0.2);">
+        <h3 style="font-family: 'Russo One', sans-serif; font-size: 1.5rem; color: var(--pta-gold-accent, #ffd700); text-transform: uppercase; letter-spacing: 0.1em; text-shadow: 0 0 15px rgba(255, 215, 0, 0.5); margin-bottom: 1rem;">Empolgação dos Juízes</h3>
+        <div id="contest-stars" style="display: flex; justify-content: center; gap: 2rem;"></div>
+    </div>
+
+    <!-- Participants Section -->
+    <div style="margin-bottom: 2rem;">
+        <h3 style="font-family: 'Exo 2', sans-serif; font-size: 1.2rem; color: rgba(200, 220, 255, 0.95); text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 1rem;">Participantes</h3>
+        <div id="contest-participants" class="contest-participants" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 1.5rem; min-height: 150px;"></div>
+    </div>
+
+    <!-- Controls Section -->
+    <div class="contest-controls">
+        <button data-action="showHistory">Ver Histórico</button>
+        {{#if isGM}}
+            <button data-action="clearContest">Limpar Concurso</button>
+        {{/if}}
+    </div>
+</div>
